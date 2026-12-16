@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235503-A6D6-PlanarPinnedDistancesAtSquareLatticeScale",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f018ecec5f02ec612d67413e49d86e5a10690eea31fc0e2cfbfd2d0c83c1e409",
+      "source": {
+        "revision": "3cd890a53d172a7d5d443bc59cf69498ec2098ef",
+        "path": "README.md",
+        "sha256": "971554e01a5c46d34e2a85e5106e55e00789f448849686a94a123c855e8904c8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 168, Problem 1, equation (6), in the paragraph beginning “An old and no doubt very difficult problem of mine,” which allows arbitrary planar configurations.",
+        "prior_credit": "Paul Erdős stated the lower-bound question in the cited equation. His 1946 square-grid construction gives an upper bound of the same order for the number of distinct distances among all pairs in those sets, which also bounds the count from each point."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real constant $c>0$ and an integer $N\\ge 2$ such that every such set with $n\\ge N$ contains a point $x$ satisfying $$D_A(x)\\ge \\frac{cn}{\\sqrt{\\log n}}\\,?$$ Here $\\log$ is the natural logarithm.",
+          "title": "Erdős’s planar pinned distance problem at the square lattice scale",
+          "value": "This formulation fixes a uniform constant and a size threshold for finding a single point that sees distinct distances at the scale set by the square lattice."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$ 和整数 $N\\ge 2$，使得每个满足 $n\\ge N$ 的这类点集都含有一点 $x$，满足 $$D_A(x)\\ge \\frac{cn}{\\sqrt{\\log n}}\\,?$$ 其中 $\\log$ 为自然对数。",
+          "title": "埃尔德什平面定点距离问题的整数网格量级",
+          "value": "该命题用统一常数和点数门槛表述单点距离数的下界，其量级由整数网格给出。"
+        }
+      }
+    }
+  }
 }
